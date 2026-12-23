@@ -1,0 +1,10 @@
+Builder make.fun satu entry. Jangan submit; koordinator yang submit.
+Bounty slug: u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf
+Judul entry: Silence About the Pink Whites
+Teks entry persis (127/160, satu baris, tanpa tanda kutip pembungkus):
+I traded your ankle sock to the dryer for silence about the red shirt you swore was colourfast and the whites now wearing pink.
+Langkah build: kit fresh di direktori terpisah, init di direktori entry baru,
+tulis prompt.txt/main.py/README.md/LICENSE sendiri, jalankan main.py,
+edit main.py, jalankan lagi, commit git lokal, buat repo publik baru,
+push semua file entry, set About repo, verifikasi pre-submit guard dan
+grader env check harus PASS, lalu lapor lengkap tanpa submit.
